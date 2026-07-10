@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Wesley Santos Cardoso
+# Wesley Santos Cardoso
 
 **`Desenvolvedor Back-End`**
 
