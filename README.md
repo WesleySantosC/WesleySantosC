@@ -8,8 +8,6 @@ Atualmente, atuo como estagiário de SRE na **Michelin Connected Fleet**, trabal
 
 Tenho experiência com desenvolvimento Back-End, principalmente utilizando **PHP**, e venho ampliando meus conhecimentos em **Python, Linux, Docker e ferramentas de observabilidade**.
 
-Tenho interesse em confiabilidade de sistemas, automação de processos, infraestrutura e engenharia de software, buscando constantemente aprimorar minhas habilidades técnicas.
-
 <p align="left">
     <a href="https://github.com/WesleySantosC?tab=repositories">
         <img 
